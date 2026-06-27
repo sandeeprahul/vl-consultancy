@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "852570504455",
+    "project_id": "vl-consultancy",
+    "storage_bucket": "vl-consultancy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:852570504455:android:8ccb414d25fd71081719a2",
+        "android_client_info": {
+          "package_name": "com.aitrix.vl_tax"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNUfYLhtZ1WbmOxpYcR3vntwAVkKl_lps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
